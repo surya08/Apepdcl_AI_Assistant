@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-core
+langchain-groq
+langgraph
+requests
+pyngrok
