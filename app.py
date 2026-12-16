@@ -15,7 +15,7 @@ st.set_page_config(
     page_icon="⚡",
     layout="centered"
 )
-st.title("⚡APEPDCL Consumer Assistance")
+# st.title("⚡APEPDCL Consumer Assistance")
 st.caption("Ask general electricity questions, or look up User & Consumer details.")
 
 # 2. Set Groq API Key & Backend URL
