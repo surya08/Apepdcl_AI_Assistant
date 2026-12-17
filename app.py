@@ -33,7 +33,7 @@ def get_user_details(userid: str, password: str) -> str:
     try:
         response = requests.post(
             f"{BASE_URL}/userDetails",
-            json={"userid": userid, "password": password},
+            json={"vUserName": userid, "vPassWord": password},
             timeout=15
         )
         response.raise_for_status()
