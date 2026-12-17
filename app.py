@@ -51,8 +51,8 @@ def get_consumer_details(service_number: str, receipt_number: str) -> str:
         response = requests.post(
             f"{BASE_URL}/consumerDetails",
             json={
-                "serviceNumber": service_number,
-                "receiptNumber": receipt_number
+                "vConsumerNo": service_number,
+                "vConsumerNo": receipt_number
             },
             timeout=15
         )
