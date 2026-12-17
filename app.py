@@ -21,7 +21,7 @@ st.caption("Ask general electricity questions, or look up User & Consumer detail
 # 2. Set Groq API Key & Backend URL
 # Note: Replace BASE_URL with the ngrok tunnel pointing to your local port 5000 API
 os.environ["GROQ_API_KEY"] = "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"
-BASE_URL = "https://your-backend-api.ngrok-free.dev"  # Change to your port 5000 ngrok URL
+BASE_URL = "https://mutilator-darwinism-uncheck.ngrok-free.dev "  # Change to your port 5000 ngrok URL
 
 # 3. Define API Tools
 @tool
